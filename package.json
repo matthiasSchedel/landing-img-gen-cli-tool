@@ -1,0 +1,18 @@
+{
+  "name": "landing-img-gen-cli-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:images": "tsx scripts/generate-images.ts",
+    "new:project": "tsx scripts/new-project.ts"
+  },
+  "dependencies": {
+    "@fal-ai/serverless-client": "^0.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.19",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
